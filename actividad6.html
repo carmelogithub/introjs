@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Actividad 6 - DOM</h2>
+    <p id="parrafo1">Texto del párrafo 1</p>
+    <button onclick="cambiarEstiloYContenido()">Cambiar Estilo y Contenido</button>
+    <script>
+       function cambiarEstiloYContenido() {
+       // Selecciona el párrafo por su ID
+        const parrafo1 = document.getElementById('parrafo1');
+
+        // Cambia el color del texto a azul
+        parrafo1.style.color = 'blue';
+
+        // Cambia el tamaño de la fuente a 20px
+        parrafo1.style.fontSize = '20px';
+
+        // Cambia el contenido del párrafo
+        parrafo1.textContent = 'El contenido del párrafo ha sido modificado mediante JavaScript.';
+       }
+    </script>
+</body>
+</html>

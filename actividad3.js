@@ -1,0 +1,18 @@
+console.log("Carrito de Compras");
+let unidades=100;
+let precio=7.25;
+let subtotal=unidades*precio;
+let iva=subtotal*0.21;
+let total=subtotal+iva;
+console.log("Unidades: " + unidades);
+console.log("Precio por unidad: " + precio.toFixed(2)+ " €");
+console.log("Subtotal: " + subtotal.toFixed(2)+ " €");
+console.log("IVA (21%): " + iva.toFixed(2)+ " €");
+console.log("Total a pagar: " + total.toFixed(2)+ " €");
+document.write("<h2>Actividad 3</h2>");
+document.write("<h1>Carrito de Compras</h1>");
+document.write("<p>Unidades: " + unidades + "</p>");
+document.write("<p>Precio por unidad: " + precio.toFixed(2)+ " €</p>");
+document.write("<p>Subtotal: " + subtotal.toFixed(2)+ " €</p>");
+document.write("<p>IVA (21%): " + iva.toFixed(2)+ " €</p>");
+document.write("<h2>Total a pagar: " + total.toFixed(2)+ " €</h2>");

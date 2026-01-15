@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Actividad 8 - Atributos</h2>
+    <a href="https://www.google.com">Google</a>
+    <button onclick="cambiar()">Sorpresa</button>
+    <script>
+        function cambiar(){
+            const atributo=document.getElementsByTagName("a")[0];
+            atributo.setAttribute("href","https://www.youtube.com");
+            window.alert("Parece que no ha pasado nada, verdad?");
+        }
+    </script>
+</body>
+</html>
